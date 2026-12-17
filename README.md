@@ -1,15 +1,15 @@
-# 📄 Du scan au dossier
+# 📄 From Scanned Document to Case File
 
-**OCR · Traitement parallèle · Interface de gestion**
+**OCR · Parallel Processing · Case Management UI**
 
-Une équipe reçoit des pièces scannées. Lorsqu’un document est écarté, elle doit comprendre pourquoi et savoir quoi reprendre.
+A team receives scanned documents. When a document is rejected, the team needs to know why and what to fix.
 
-## Ce que j’ai développé
+## What I Built
 
-J’ai adapté le connecteur de reconnaissance de texte, intégré sa réponse au traitement des fichiers et parallélisé le classement des pièces lors d’une migration.
+I adapted the optical character recognition (OCR) connector, integrated its results into the file-processing workflow, and parallelized document classification during a migration.
 
-**Côté utilisateur**, j’ai fait remonter le motif de rejet dans l’interface et ajouté des actions groupées. L’équipe peut ainsi examiner les exceptions et traiter plusieurs pièces à la fois.
+**In the user interface**, I exposed rejection reasons and added bulk actions so the team could review exceptions and process several documents at once.
 
 ---
 
-[Enzo Marcelli](https://github.com/EnzoMrcli) · Projet collectif · Présentation anonymisée, sans code ni données client.
+[Enzo Marcelli](https://github.com/EnzoMrcli) · Team project · Anonymized case study with no client code or data.
